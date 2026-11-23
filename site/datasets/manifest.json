@@ -44,6 +44,17 @@
         "samples": 1501,
         "replayVersion": 1
       }
+    },
+    {
+      "id": "adaptive",
+      "name": "Adaptive tracking",
+      "file": "datasets/adaptive.json",
+      "duration": 15.0,
+      "metadata": {
+        "uavs": 4,
+        "samples": 1501,
+        "replayVersion": 1
+      }
     }
   ],
   "default": "circular-constant-orientation"
