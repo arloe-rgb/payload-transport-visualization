@@ -55,6 +55,83 @@
         "samples": 1501,
         "replayVersion": 1
       }
+    },
+    {
+      "id": "adaptive2",
+      "name": "adaptive 2",
+      "file": "datasets/adaptive2.json",
+      "duration": 15.0,
+      "metadata": {
+        "uavs": 4,
+        "samples": 1501,
+        "replayVersion": 1
+      }
+    },
+    {
+      "id": "adap-ang",
+      "name": "adapt. ang",
+      "file": "datasets/adap-ang.json",
+      "duration": 15.0,
+      "metadata": {
+        "uavs": 4,
+        "samples": 1501,
+        "replayVersion": 1
+      }
+    },
+    {
+      "id": "adap-ang2",
+      "name": "adapt. ang2",
+      "file": "datasets/adap-ang2.json",
+      "duration": 15.0,
+      "metadata": {
+        "uavs": 4,
+        "samples": 1501,
+        "replayVersion": 1
+      }
+    },
+    {
+      "id": "adap-ang3",
+      "name": "adapt. ang3",
+      "file": "datasets/adap-ang3.json",
+      "duration": 15.0,
+      "metadata": {
+        "uavs": 4,
+        "samples": 1501,
+        "replayVersion": 1
+      }
+    },
+    {
+      "id": "circ-pres",
+      "name": "circ-pres",
+      "file": "datasets/circ-pres.json",
+      "duration": 15.0,
+      "metadata": {
+        "uavs": 4,
+        "samples": 1501,
+        "replayVersion": 1
+      }
+    },
+    {
+      "id": "sin-pres",
+      "name": "sin-pres",
+      "file": "datasets/sin-pres.json",
+      "duration": 15.0,
+      "metadata": {
+        "uavs": 4,
+        "samples": 1501,
+        "replayVersion": 1
+      }
+    },
+    {
+      "id": "lin-pres",
+      "name": "lin-pres",
+      "file": "datasets/lin-pres.json",
+      "duration": 15.0,
+      "metadata": {
+        "uavs": 4,
+        "samples": 1501,
+        "replayVersion": 1
+      }
     }
   ],
   "default": "circular-constant-orientation"
